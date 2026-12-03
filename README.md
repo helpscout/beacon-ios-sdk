@@ -1,6 +1,6 @@
 # Beacon SDK
 
-![Cocoapods Version](https://img.shields.io/cocoapods/v/Beacon)
+![Version](https://img.shields.io/github/v/release/helpscout/beacon-ios-sdk)
 
 Help Scout's Beacon SDK allows you to embed the same Beacon functionality we have for the web inside your iOS app. Beacons provide a quick and straightforward way for customers to flip through your knowledge base or reach out to your team.
 
@@ -21,13 +21,7 @@ Beacon is available through [Swift Package Manager](https://swiftpackageregistry
 
 ### CocoaPods
 
-Beacon is available through [CocoaPods][1]. To install it, add the following line to your `Podfile`:
-
-```ruby
-pod 'Beacon'
-```
-
-Beacon is currently distributed as a dynamic framework so the `use_frameworks!` flag will also need to be present in your Podfile.
+CocoaPods is no longer supported. Beacon 4.2.0 is the last version published to CocoaPods, because the CocoaPods trunk became read-only in December 2026. To get later versions, remove `pod 'Beacon'` from your `Podfile`, run `pod install`, then add Beacon with Swift Package Manager.
 
 ### Manually
 
@@ -49,9 +43,6 @@ To run the SwiftUI example you can cd into the Examples/SwiftUI Example director
 
 See our [developer site](https://developer.helpscout.com/beacon-2/ios/) for more customization options available through the SDK.
 
-[1]:    http://cocoapods.org
-[2]:    https://github.com/Carthage/Carthage#adding-frameworks-to-an-application
-
 ## Support
 
-For issues or questions, contact Help Scout support at For issues or questions, contact Help Scout support at [help@helpscout.com](mailto:help@helpscout.com?subject=%5BiOS%20Beacon%20SDK%5D%20Issue%20report&body=Technical%20details%0A%0A-%20Beacon%20version%3A%0A-%20iOS%20OS%20version%3A%0A-%20Device%20make%2Fmodel%3A%0A-%20Impacted%20user%20count%3A%0A%0AActual%20outcome%0A%0A%20%20%20%20Beacon%20did%20or%20did%20not...%0A%0AExpected%20outcome%0A%0A%20%20%20%20Beacon%20should...%0A%0ASteps%20to%20reproduce%0A%0A%20%20%20%201.%20%E2%80%A6%0A%20%20%20%202.%20%E2%80%A6%0A%20%20%20%203.%20%E2%80%A6%0A%0AScreenshots%2FScreen%20Recording%0A%0A%20%20%20%20Please%20add%20any%20images%20or%20videos%20to%20support%20your%20report.%0A%0AAdditional%20Information%0A%0A%20%20%20%20Please%20attach%20any%20crash%20logs)
+For issues or questions, contact Help Scout support at [help@helpscout.com](mailto:help@helpscout.com?subject=%5BiOS%20Beacon%20SDK%5D%20Issue%20report&body=Technical%20details%0A%0A-%20Beacon%20version%3A%0A-%20iOS%20OS%20version%3A%0A-%20Device%20make%2Fmodel%3A%0A-%20Impacted%20user%20count%3A%0A%0AActual%20outcome%0A%0A%20%20%20%20Beacon%20did%20or%20did%20not...%0A%0AExpected%20outcome%0A%0A%20%20%20%20Beacon%20should...%0A%0ASteps%20to%20reproduce%0A%0A%20%20%20%201.%20%E2%80%A6%0A%20%20%20%202.%20%E2%80%A6%0A%20%20%20%203.%20%E2%80%A6%0A%0AScreenshots%2FScreen%20Recording%0A%0A%20%20%20%20Please%20add%20any%20images%20or%20videos%20to%20support%20your%20report.%0A%0AAdditional%20Information%0A%0A%20%20%20%20Please%20attach%20any%20crash%20logs)
