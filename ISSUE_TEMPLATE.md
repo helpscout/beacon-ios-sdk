@@ -9,7 +9,6 @@ Thank you for taking the time to submit an issue with the details requested belo
 **Technical Details:**
 
 - Beacon install method: 
-    [ ] Carthage, 
     [ ] Swift Package Manager,
     [ ] Manual
 - SDK version:
